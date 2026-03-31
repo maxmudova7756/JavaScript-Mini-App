@@ -1,0 +1,85 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+.container{
+	width: 80%;
+	margin: 0 auto;
+}
+.navbar{
+	background-color: rgb(0, 0, 53);
+	padding: 10px 0px;
+}
+nav{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	color: white;
+}
+nav button{
+	padding: 5px 10px;
+	background-color: aqua;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+/* ======================== */
+.modal-container{
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100vh;
+	background-color: rgba(0, 0, 0, 0.7);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+.modal{
+	width: 350px;
+	background-color: white;
+	padding: 25px;
+	border-radius: 10px;
+	box-shadow: 0px 0px 25px 2px rgb(107, 107, 107);
+}
+.modal-head{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid gray;
+	margin-bottom: 15px;
+	padding-bottom: 5px;
+}
+.modal-head button{
+	background-color: inherit;
+	border: none;
+	cursor: pointer;
+	padding: 10px;
+}
+.modal-body p{
+	text-align: justify;
+}
+.my-form input, 
+.my-form button{
+	width: 100%;
+	margin-bottom: 10px;
+	padding: 10px;
+}
+.hide{
+	display: none;
+}
+
+table{
+	margin-top: 25px;
+	width: 100%;
+	border-collapse: collapse;
+}
+table tr{
+	border-bottom: 1px solid gray;
+}
+table td,
+table th{
+	text-align: left;
+	padding: 5px;
+}

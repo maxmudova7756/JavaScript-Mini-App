@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Document</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<div class='navbar'>
+		<div class='container'>
+			<nav>
+				<h2>Amaliyot 1</h2>
+				<button class='show-btn'>Modal</button>
+			</nav>
+		</div>
+	</div>
+
+	<div class='container'>
+		<table>
+			<thead>
+				<tr>
+					<th>T/R</th>
+					<th>Username</th>
+					<th>Password</th>
+					<th>Action</th>
+				</tr>
+			</thead>
+			<tbody>
+			</tbody>
+		</table>
+	</div>
+
+	<div class='modal-container hide'>
+		<div class="modal">
+			<div class="modal-head">
+				<h2>Modal</h2>
+				<button class='hide-btn'>❌</button>
+			</div>
+			<div class="modal-body">
+				<form action="" class='my-form'>
+					<input type="text" name='username' placeholder='Username' required>
+					<input type="text" name='password' placeholder='Password' required>
+					<input type="text" name='confirm' placeholder='Confirm Password' required>
+					<button>Submit</button>
+				</form>
+			</div>
+		</div>
+	</div>
+	<ul></ul>
+	<script src="main.js"></script>
+</body>
+
+</html>
